@@ -364,3 +364,5 @@ fn has_line_terminator(lineterm: LineTerminator, literal: &str) -> bool {
         literal.as_bytes().iter().copied().any(|b| b == lineterm.as_byte())
     }
 }
+
+// overnight leaf-only change
