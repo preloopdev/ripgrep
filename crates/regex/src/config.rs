@@ -51,7 +51,7 @@ impl Default for Config {
             dot_matches_new_line: false,
             swap_greed: false,
             ignore_whitespace: false,
-            unicode: true,
+            unicode: false,
             octal: false,
             // These size limits are much bigger than what's in the regex
             // crate by default.
