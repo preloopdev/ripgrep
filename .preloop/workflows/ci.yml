@@ -33,9 +33,11 @@ jobs:
         - build: pinned
           os: preloop-ubuntu-24.04-4vcpu-16gb
           rust: 1.96.0
+          target: ''
         - build: stable
           os: preloop-ubuntu-24.04-4vcpu-16gb
           rust: stable
+          target: ''
     steps:
     - name: Checkout repository
       uses: actions/checkout@v7
